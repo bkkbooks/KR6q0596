@@ -1,8 +1,8 @@
 canonical_identifier: bkk:krp/KR6q0596/j/v1/juan/0
 seq: 0
 front:
-  text: 斗南暐禪師語錄序
-  hash: sha256:92e45e73ae02623e5b6811e85298c414e32952d49d15e09b49a56f472a0e61ab
+  text: 斗南暐禪師語録序
+  hash: sha256:4eb3633db25ed75d69f4da97c1bc3557f8b4c7dc4eace5f4ff4256ae27f3ff04
   markers:
   - {type: 序, offset: 0, content: 序, id: KR6q0596_J_000-mulu-1, level: '1'}
 body:
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J40/J40nB488.xml
     old_id: J40nB488
-hash: sha256:2d831bbfd03c73104828878e9175cb1b8c50f931bd56f0409a6ab6fb9e3ee122
+hash: sha256:b9e236a04b6b92ee574cae889923c485f0bed74faf6e8a38b579c120570f06d8
