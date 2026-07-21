@@ -21,12 +21,12 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0596_000.yaml, hash: 'sha256:b9e236a04b6b92ee574cae889923c485f0bed74faf6e8a38b579c120570f06d8'}
+  - {seq: 0, filename: KR6q0596_000.yaml, hash: 'sha256:0192736f470230d22534e226fe6d09bdad65105fb6940b98e9545de3df4827f7'}
   - {seq: 1, filename: KR6q0596_001.yaml, hash: 'sha256:14d408ca18f76f819ae5e8888efc6e72ae3783573a9e4701ba11f396d0011165'}
   - {seq: 2, filename: KR6q0596_002.yaml, hash: 'sha256:5d97d01873984ae0328aea7b2bed9b951b67f730fbd0b0a08a542c0bfc7cae18'}
   - {seq: 3, filename: KR6q0596_003.yaml, hash: 'sha256:701c374640e51fcc2dfb4e3f5111b51610ec1d98195ab2c0d7c327c0d820a711'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0596_000.markers.yaml, hash: 'sha256:90ede8ad8400a185e9a304774d867c42a52bdd666def7fdf54d54ca763570a85'}
+  - {seq: 0, role: markers, filename: assets/KR6q0596_000.markers.yaml, hash: 'sha256:f14d346288a445059d066533997e29aece644451a1de6439c280cdf288e9a985'}
   - {seq: 1, role: markers, filename: assets/KR6q0596_001.markers.yaml, hash: 'sha256:f8b0bd5bcfb137b2099e70665315b30fbd442ceda823a52dd338deaf4293814a'}
   - {seq: 2, role: markers, filename: assets/KR6q0596_002.markers.yaml, hash: 'sha256:bb4281f55c57bbcc2792f2ebaca6f1766031cec5c168036af14c8cc8e78340c3'}
   - {seq: 3, role: markers, filename: assets/KR6q0596_003.markers.yaml, hash: 'sha256:380bc113a45ae81cb18044fecd865f06c8ea5c1adc6bcb7a21aa626ca78f488b'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0596_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -1011,7 +1011,7 @@ table_of_contents:
   label: 為秋月禪人起龕
   type: mulu
   level: 1
-hash: sha256:67180b928828a9d4a0c9af6a2e300ac291845fc1600fb9b30437368ab8dc496c
+hash: sha256:babbe00f7307ef75bc19e1c4884053f12fd3af46bbe9b5102431f935ce2bd5d8
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
